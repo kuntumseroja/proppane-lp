@@ -5,3 +5,6 @@ out/
 .env.*
 !.env.example
 .DS_Store
+ios/Proppane.xcodeproj/xcuserdata/
+ios/DerivedData/
+ios/*.xcworkspace/xcuserdata/
